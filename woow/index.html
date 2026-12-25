@@ -16,12 +16,15 @@ main{max-width:860px;margin:auto;padding:20px 16px}
 h1{font-size:32px;line-height:1.08;margin:6px 0 18px}h1::after{content:"";display:block;width:92px;height:9px;margin-top:8px;border-radius:9px;background:linear-gradient(90deg,var(--coral) 0 55%,var(--mint) 55% 80%,var(--caramel) 80%)}
 h2{font-size:21px;margin:26px 0 10px}
 .g{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.cg{grid-auto-rows:1fr}
 .t{position:relative;overflow:hidden;display:block;padding:18px 16px;min-height:126px;color:#fff;text-decoration:none;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);border-radius:34px 10px 34px 10px;transition:transform .18s}
 .t:nth-child(even){border-radius:10px 34px 10px 34px}
 .t::after{content:"";position:absolute;right:-20px;bottom:-24px;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.2)}
 .t:nth-child(3n+2)::after{border-radius:50% 50% 0 50%}.t:nth-child(3n)::after{border-radius:8px;transform:rotate(28deg)}
 .t:hover,.t:focus-visible{transform:rotate(-1.5deg) translateY(-3px)}
 .t b{display:block;font-size:20px;line-height:1.12;margin-bottom:8px}
+.t .ty{display:block;margin-top:8px;font-size:13px;font-weight:700;opacity:.9}
+.t .nw{display:inline-block;font-style:normal;font-size:11px;font-weight:700;background:#fff;color:#1b0f33;padding:2px 9px;border-radius:99px;margin-bottom:8px}
 .card{background:#fff;border:2px solid var(--ink);border-radius:26px 8px 26px 8px;box-shadow:4px 4px 0 var(--lilac);padding:16px;margin:14px 0}
 .card:nth-of-type(3n+2){box-shadow:4px 4px 0 var(--mint)}.card:nth-of-type(3n){box-shadow:4px 4px 0 #ffc9bc}
 summary{cursor:pointer}

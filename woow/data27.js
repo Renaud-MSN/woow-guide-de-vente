@@ -21,3 +21,7 @@ Y27.concepts.forEach(k=>{
  const V=CONCEPTS.find(c=>c.id==='vice-versa');
  V.facts.push('Acétate bicolore.','Trois formes : une petite hexagonale, une grande ronde et une carrée arrondie.','Une nouvelle spatule WOOW fait son entrée, avec la couleur en vice-versa.');
  V.tbcFacts=['Trois VICE VERSA s’exposent aussi en couleurs asymétriques (le PDF ne précise pas lesquels).'];}
+
+// Slogans des solaires 2026 (validés) ; ligne « type · matière » affichée par les tuiles.
+{const SL={'SUPER CURVED':'Mi-ronde, mi-pantos, asymétrique.','SUPER STRAIGHT':'Une ligne franche autour du visage.','SUPER EAST':'Des lignes en pointe, un acétate qui brille.','SUPER WEST':'La même brillance, dans l’autre direction.','SUPER ROUND':'Une forme ronde, un trait de couleur en diagonale.','SUPER SQUARE':'Des angles, un trait de couleur, du piquant.','SUPER UP':'Deux tons, entre ombre et lumière.','SUPER DOWN':'L’autre moitié du duo, en deux tons.'};
+ CONCEPTS.forEach(c=>{if(SL[c.n])c.tag=SL[c.n];});}
