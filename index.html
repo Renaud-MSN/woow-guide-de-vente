@@ -38,6 +38,27 @@ a.t:focus-visible{outline:4px solid var(--yellow);outline-offset:4px}
 .m::after{content:"★";right:128px;top:22px;font-size:38px;color:#fff;transform:rotate(14deg);line-height:1}
 .m:hover{transform:rotate(-1deg) translateY(-3px)}
 @media (prefers-reduced-motion:reduce){a.t{transition:none}.w:hover,.m:hover{transform:none}}
+@media(max-width:639px){
+header{padding:16px 16px 40px}
+header b{font-size:24px}
+header::before{width:110px;height:110px;right:-34px;top:-44px;box-shadow:-48px 74px 0 -44px var(--mint)}
+header::after{width:40px;height:40px;right:84px;bottom:-18px}
+header i{font-size:26px;bottom:8px}
+main{padding:16px 14px 24px}
+h1{font-size:21px;margin-bottom:6px}
+.sub{font-size:15px;margin-bottom:16px}
+.g{gap:14px}
+a.t{min-height:0;height:150px;padding:14px 16px}
+.w b{font-size:42px}
+.m b{font-size:40px}
+a.t em{font-size:16px;margin-top:4px}
+a.t span{font-size:14px;margin-top:0}
+.w::before{width:96px;height:96px;right:-26px;top:-30px;box-shadow:-30px 58px 0 -36px var(--mint)}
+.w::after{width:34px;height:34px;right:74px;top:22px}
+.m::before{width:84px;height:84px;right:-20px;top:-26px;box-shadow:-14px 60px 0 -34px var(--pink)}
+.m::after{font-size:28px;right:98px;top:16px}
+.m b i{padding:0 9px}
+}
 </style></head><body>
 <header><b>L'ASSISTANT COMMERCIAL</b><i aria-hidden="true">★</i></header>
 <main><h1>WOOW &amp; MINI WOOW&nbsp;: toutes les collections à portée de main</h1><p class="sub">Découvrez et sélectionnez les modèles adaptés à votre magasin.</p>
